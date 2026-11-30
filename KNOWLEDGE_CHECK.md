@@ -14,4 +14,4 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+The function is book-analyzer-dev. Chalice created a separate function because the Lab 07 function is triggered by S3 uploads, while the API routes are triggered by HTTP requests through API Gateway, so all the routes go into their own Lambda function.
